@@ -1,0 +1,33 @@
+# Config files với thông tin nhạy cảm
+config/config.h
+
+# File tạm thời
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+/tmp/
+
+# Build artifacts
+*.hex
+*.elf
+*.bin
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*~
