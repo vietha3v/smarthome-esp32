@@ -40,7 +40,7 @@ void setup() {
   delay(1000);
   
   Serial.println("\n======================================");
-  Serial.println("ThanhOceanPark - WiFi Manager");
+  Serial.println("ThanhSmartHome - WiFi Manager");
   Serial.println("======================================");
   
   // Khởi tạo thiết bị (đảm bảo quạt tắt)

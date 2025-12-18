@@ -65,7 +65,7 @@ void setup() {
   delay(1000);
   
   Serial.println("======================================");
-  Serial.println("ThanhOceanPark - Blynk Control");
+  Serial.println("ThanhSmartHome - Blynk Control");
   Serial.println("======================================");
   
   // Cấu hình GPIO

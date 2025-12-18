@@ -23,7 +23,7 @@ void setup() {
   Serial.begin(115200);
   delay(1000);
   
-  Serial.println("ThanhOceanPark - Basic Control Example");
+  Serial.println("ThanhSmartHome - Basic Control Example");
   Serial.println("=======================================");
   
   // Cấu hình các chân GPIO

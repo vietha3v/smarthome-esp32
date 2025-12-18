@@ -23,7 +23,7 @@ String getHTML() {
   String html = "<!DOCTYPE html><html><head>";
   html += "<meta charset='UTF-8'>";
   html += "<meta name='viewport' content='width=device-width, initial-scale=1'>";
-  html += "<title>ThanhOceanPark Control</title>";
+  html += "<title>ThanhSmartHome Control</title>";
   html += "<style>";
   html += "@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');";
   html += "body { font-family: 'Roboto', 'Segoe UI', Arial, sans-serif; text-align: center; margin: 50px; background: #f5f5f5; }";
@@ -34,7 +34,7 @@ String getHTML() {
   html += "h1 { color: #333; }";
   html += "</style></head><body>";
   html += "<div class='container'>";
-  html += "<h1>🏠 ThanhOceanPark Control</h1>";
+  html += "<h1>🏠 ThanhSmartHome Control</h1>";
   html += "<p>IP: " + WiFi.localIP().toString() + "</p>";
   
   // LED 1
@@ -136,7 +136,7 @@ String getLogHTML() {
   String html = "<!DOCTYPE html><html><head>";
   html += "<meta charset='UTF-8'>";
   html += "<meta name='viewport' content='width=device-width, initial-scale=1'>";
-  html += "<title>📋 Log Monitor - ThanhOceanPark</title>";
+  html += "<title>📋 Log Monitor - ThanhSmartHome</title>";
   html += "<style>";
   html += "@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&display=swap');";
   html += "body { font-family: 'Roboto Mono', monospace; background: #1e1e1e; color: #d4d4d4; margin: 0; padding: 20px; }";

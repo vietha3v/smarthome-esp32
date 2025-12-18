@@ -1,6 +1,6 @@
 # Thư mục Cấu hình - Config
 
-Thư mục này chứa các file cấu hình cho dự án ThanhOceanPark.
+Thư mục này chứa các file cấu hình cho dự án ThanhSmartHome.
 
 ## File Cấu hình
 
@@ -67,7 +67,7 @@ digitalWrite(LED_PIN, HIGH);
 - `MQTT_PORT` - Port MQTT (mặc định: 1883)
 
 ### OTA
-- `OTA_HOSTNAME` - Tên hostname cho OTA (mặc định: "ThanhOceanPark")
+- `OTA_HOSTNAME` - Tên hostname cho OTA (mặc định: "ThanhSmartHome")
 - `OTA_PASSWORD` - Mật khẩu OTA
 
 ### Khác

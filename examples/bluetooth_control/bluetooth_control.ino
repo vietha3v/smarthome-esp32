@@ -109,11 +109,11 @@ void setup() {
   digitalWrite(LED_PIN, LOW);
   digitalWrite(RELAY_PIN, LOW);
   
-  Serial.println("\nThanhOceanPark - Bluetooth Control Example");
+  Serial.println("\nThanhSmartHome - Bluetooth Control Example");
   Serial.println("===========================================");
   
   // Khởi tạo BLE Device
-  BLEDevice::init("ThanhOceanPark"); // Tên hiển thị khi scan
+  BLEDevice::init("ThanhSmartHome"); // Tên hiển thị khi scan
   
   // Tạo BLE Server
   BLEServer *pServer = BLEDevice::createServer();
@@ -162,7 +162,7 @@ void setup() {
   BLEDevice::startAdvertising();
   
   Serial.println("BLE Server started!");
-  Serial.println("Device name: ThanhOceanPark");
+  Serial.println("Device name: ThanhSmartHome");
   Serial.println("Waiting for connections...");
 }
 

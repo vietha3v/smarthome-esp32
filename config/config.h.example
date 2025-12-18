@@ -1,5 +1,5 @@
 /*
- * File Cấu hình Mẫu cho ThanhOceanPark - ESP32
+ * File Cấu hình Mẫu cho ThanhSmartHome - ESP32
  * 
  * Hướng dẫn:
  * 1. Copy file này thành config.h
@@ -28,13 +28,13 @@
 #define MQTT_PASSWORD "your_mqtt_password"
 
 // ========== CẤU HÌNH OTA ==========
-#define OTA_HOSTNAME "ThanhOceanPark"
+#define OTA_HOSTNAME "ThanhSmartHome"
 #define OTA_PASSWORD "your_ota_password"
 
 // ========== CẤU HÌNH BLYNK CLOUD ==========
 // Lấy token từ https://blynk.cloud/ sau khi tạo device
 #define BLYNK_TEMPLATE_ID "TMPxxxxxx"        // Optional: Template ID từ Blynk Cloud
-#define BLYNK_TEMPLATE_NAME "ThanhOceanPark"  // Optional: Template name
+#define BLYNK_TEMPLATE_NAME "ThanhSmartHome"  // Optional: Template name
 #define BLYNK_AUTH_TOKEN "your_blynk_token"   // ⬅️ Token từ Blynk Cloud (bắt buộc)
 #define BLYNK_SERVER "blynk.cloud"            // Blynk Cloud server
 #define BLYNK_PORT 80                         // Port cho HTTP
